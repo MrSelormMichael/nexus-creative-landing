@@ -1,0 +1,12 @@
+node_modules/
+.pnpm-store/
+test-download.*
+qa-run.txt
+axe-report.txt
+scripts/tmp-*
+assets/_raw/qa-*
+assets/_raw/shot-*
+assets/_raw/mob-*
+assets/_raw/c-*
+.DS_Store
+Thumbs.db
