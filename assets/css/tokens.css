@@ -1,0 +1,255 @@
+/* ==========================================================================
+   Nexus Creative Agency — central design tokens
+   Swap a build's palette, type and glass recipe here. Shared components never
+   hard-code a brand colour; they consume these variables.
+   ========================================================================== */
+
+:root {
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-micro: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --dur-micro: 280ms;
+  --dur-reveal: 900ms;
+  --dur-hero: 1100ms;
+
+  --nav-h: 74px;
+  --nav-top: 16px;
+  --gutter: clamp(20px, 4.2vw, 64px);
+  --container: 1440px;
+  --max-text: 62ch;
+
+  --radius-glass: 24px;
+  --radius-card: 28px;
+  --radius-chip: 999px;
+  --blur: 22px;
+
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-accent: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+
+  --focus: #111111;
+  --focus-inverse: #F6F3EE;
+  --selection-bg: #FF5A1F;
+  --selection-fg: #111111;
+
+  --btn-bg: #111111;
+  --btn-fg: #F6F3EE;
+  --btn-sweep: #FF5A1F;
+  --btn-sweep-fg: #111111;
+  --line: rgba(17, 17, 17, 0.16);
+  --line-strong: rgba(17, 17, 17, 0.32);
+
+  --menu-bg: rgba(246, 243, 238, 0.82);
+  --menu-fg: #111111;
+}
+
+html[data-build="a"] {
+  --bg: #F6F3EE;
+  --surface: #FBF9F5;
+  --ink: #111111;
+  --muted: #6B665F;
+  --stone: #8A867F;
+  --accent: #FF5A1F;
+  /* WCAG 4.5:1 text variant of the ember accent on the ivory surfaces. */
+  --accent-ink: #BE3A0B;
+  --accent-contrast: #111111;
+  --line: rgba(17, 17, 17, 0.16);
+  --line-strong: rgba(17, 17, 17, 0.32);
+
+  --font-body: 'Manrope', system-ui, sans-serif;
+  --font-display: 'Manrope', system-ui, sans-serif;
+  --font-accent: 'Instrument Serif', Georgia, serif;
+
+  --glass-bg: rgba(255, 255, 255, 0.46);
+  --glass-bg-strong: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.66);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  --glass-shadow: 0 28px 70px rgba(64, 42, 19, 0.16);
+  --glass-fg: #111111;
+  --glass-fallback: #F8F5EF;
+  --glass-blur: 22px;
+
+  --nav-bg: rgba(255, 255, 255, 0.46);
+  --nav-fg: #111111;
+  --nav-border: rgba(255, 255, 255, 0.7);
+  --nav-shadow: 0 18px 46px rgba(52, 34, 12, 0.14);
+
+  --menu-bg: rgba(246, 243, 238, 0.8);
+  --menu-fg: #111111;
+
+  --btn-bg: #111111;
+  --btn-fg: #F6F3EE;
+  --btn-sweep: #FF5A1F;
+  --btn-sweep-fg: #111111;
+
+  --focus: #B83A0B;
+  --selection-bg: #FF5A1F;
+  --selection-fg: #111111;
+  --loader-accent: #FF5A1F;
+}
+
+html[data-build="b"] {
+  --bg: #0B0C10;
+  --surface: #15171D;
+  --ink: #F2F2F0;
+  --muted: #A5A5A0;
+  --stone: #70717A;
+  --accent: #FF9B3D;
+  --accent-2: #FF7A18;
+  --accent-gradient: linear-gradient(115deg, #FFB347 0%, #FF7A18 100%);
+  --accent-contrast: #0B0C10;
+  --line: rgba(242, 242, 240, 0.14);
+  --line-strong: rgba(242, 242, 240, 0.28);
+
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-display: 'Syne', system-ui, sans-serif;
+  --font-accent: 'DM Sans', system-ui, sans-serif;
+
+  --glass-bg: rgba(255, 255, 255, 0.09);
+  --glass-bg-strong: rgba(255, 255, 255, 0.13);
+  --glass-border: rgba(255, 255, 255, 0.22);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  --glass-shadow: 0 30px 90px rgba(0, 0, 0, 0.52);
+  --glass-fg: #F2F2F0;
+  --glass-fallback: #1A1C23;
+  --glass-blur: 24px;
+
+  --nav-bg: rgba(11, 12, 16, 0.5);
+  --nav-fg: #F2F2F0;
+  --nav-border: rgba(255, 255, 255, 0.2);
+  --nav-shadow: 0 20px 55px rgba(0, 0, 0, 0.42);
+
+  --menu-bg: rgba(11, 12, 16, 0.82);
+  --menu-fg: #F2F2F0;
+
+  --btn-bg: #F2F2F0;
+  --btn-fg: #0B0C10;
+  --btn-sweep: linear-gradient(115deg, #FFB347, #FF7A18);
+  --btn-sweep-fg: #0B0C10;
+
+  --focus: #FFB347;
+  --selection-bg: #FF9B3D;
+  --selection-fg: #0B0C10;
+  --loader-accent: #FF7A18;
+}
+
+html[data-build="c"] {
+  --bg: #F7F7FB;
+  --surface: #FFFFFF;
+  --ink: #14141F;
+  --muted: #5F5F73;
+  --stone: #8C8CA1;
+  --accent: #6C4DFF;
+  --accent-contrast: #FFFFFF;
+  --peach: #FFD3B8;
+  --lilac: #D9CCFF;
+  --sky: #BFE3FF;
+  --mint: #CFF5E4;
+  --line: rgba(20, 20, 31, 0.12);
+  --line-strong: rgba(20, 20, 31, 0.24);
+
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-accent: 'Instrument Serif', Georgia, serif;
+
+  --glass-bg: rgba(255, 255, 255, 0.5);
+  --glass-bg-strong: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.7);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --glass-shadow: 0 28px 80px rgba(96, 75, 190, 0.15);
+  --glass-fg: #14141F;
+  --glass-fallback: #FAFAFF;
+  --glass-blur: 22px;
+
+  --nav-bg: rgba(255, 255, 255, 0.52);
+  --nav-fg: #14141F;
+  --nav-border: rgba(255, 255, 255, 0.74);
+  --nav-shadow: 0 18px 48px rgba(84, 64, 172, 0.13);
+
+  --menu-bg: rgba(247, 247, 251, 0.8);
+  --menu-fg: #14141F;
+
+  --btn-bg: #14141F;
+  --btn-fg: #FFFFFF;
+  --btn-sweep: #6C4DFF;
+  --btn-sweep-fg: #FFFFFF;
+
+  --focus: #6C4DFF;
+  --selection-bg: #6C4DFF;
+  --selection-fg: #FFFFFF;
+  --loader-accent: #6C4DFF;
+}
+
+html[data-build="d"] {
+  --bg: #EEEBE5;
+  --surface: #F7F5F1;
+  --ink: #0A0A0A;
+  --muted: #5B5B5B;
+  --stone: #6E6E6E;
+  --accent: #2B4BFF;
+  --accent-contrast: #F4F2ED;
+  --line: rgba(10, 10, 10, 0.18);
+  --line-strong: rgba(10, 10, 10, 0.42);
+
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --font-accent: 'DM Sans', system-ui, sans-serif;
+
+  --glass-bg: rgba(238, 235, 229, 0.42);
+  --glass-bg-strong: rgba(238, 235, 229, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.56);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.64);
+  --glass-shadow: 0 26px 70px rgba(10, 10, 10, 0.16);
+  --glass-fg: #0A0A0A;
+  --glass-fallback: #F2F0EA;
+  --glass-blur: 24px;
+
+  --nav-bg: rgba(238, 235, 229, 0.56);
+  --nav-fg: #0A0A0A;
+  --nav-border: rgba(255, 255, 255, 0.58);
+  --nav-shadow: 0 18px 48px rgba(10, 10, 10, 0.13);
+
+  --menu-bg: rgba(238, 235, 229, 0.82);
+  --menu-fg: #0A0A0A;
+
+  --btn-bg: #0A0A0A;
+  --btn-fg: #EEEBE5;
+  --btn-sweep: #2B4BFF;
+  --btn-sweep-fg: #FFFFFF;
+
+  --focus: #2B4BFF;
+  --selection-bg: #2B4BFF;
+  --selection-fg: #FFFFFF;
+  --loader-accent: #2B4BFF;
+}
+
+/* Internal concept selector uses the Build A light system with a neutral canvas. */
+html[data-build="selector"] {
+  --bg: #F3F1EC;
+  --surface: #FBFAF7;
+  --ink: #111111;
+  --muted: #68625B;
+  --accent: #FF5A1F;
+  --line: rgba(17, 17, 17, 0.14);
+  --glass-bg: rgba(255, 255, 255, 0.55);
+  --glass-bg-strong: rgba(255, 255, 255, 0.78);
+  --glass-fallback: #FBFAF7;
+  --glass-border: rgba(255, 255, 255, 0.7);
+  --glass-shadow: 0 28px 70px rgba(64, 42, 19, 0.14);
+  --glass-fg: #111111;
+  --font-body: 'Manrope', system-ui, sans-serif;
+  --font-display: 'Manrope', system-ui, sans-serif;
+  --font-accent: 'Instrument Serif', Georgia, serif;
+  --focus: #B83A0B;
+}
+
+html {
+  color-scheme: dark;
+}
+html[data-build="a"],
+html[data-build="c"],
+html[data-build="d"],
+html[data-build="selector"] {
+  color-scheme: light;
+}

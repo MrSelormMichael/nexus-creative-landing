@@ -1,0 +1,11 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+fs.mkdirSync('assets/img/og', { recursive: true });
+const browser = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
+const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
+await page.goto('http://127.0.0.1:4173/scripts/og-source.html', { waitUntil: 'networkidle' });
+await page.evaluate(() => document.fonts.ready);
+await page.waitForTimeout(300);
+await page.screenshot({ path: 'assets/img/og/og-image.jpg', type: 'jpeg', quality: 90 });
+console.log('wrote assets/img/og/og-image.jpg');
+await browser.close();

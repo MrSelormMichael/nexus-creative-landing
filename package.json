@@ -1,0 +1,28 @@
+{
+  "name": "nexus-creative-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nexus Creative Agency — four concept landing pages, two loaders and an internal concept selector.",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "build": "node scripts/build-pages.mjs",
+    "previews": "node scripts/build-previews.mjs",
+    "og": "node scripts/build-og.mjs",
+    "assets:images": "python scripts/process-images.py",
+    "assets:icons": "node scripts/build-icons.mjs",
+    "assets:logos": "node scripts/build-logos.mjs",
+    "assets:client-logos": "python scripts/build-client-logos.py",
+    "assets:fonts": "node scripts/fetch-fonts.mjs",
+    "verify:copy": "python scripts/verify-copy.py",
+    "verify:links": "node scripts/verify-links.mjs",
+    "qa": "node scripts/qa.mjs",
+    "qa:extra": "node scripts/qa-extra.mjs",
+    "qa:reduced": "node scripts/qa-reduced.mjs",
+    "qa:loaders": "node scripts/qa-loaders.mjs",
+    "measure": "node scripts/measure-weight.mjs",
+    "audit:a11y": "node scripts/axe-audit.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="3D camera icon">
+
+  <defs>
+    <linearGradient id="camera-amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD36A"/><stop offset=".48" stop-color="#FF9A3E"/><stop offset="1" stop-color="#FF4F1A"/>
+    </linearGradient>
+    <linearGradient id="camera-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B4354"/><stop offset=".48" stop-color="#1B202A"/><stop offset="1" stop-color="#080A0F"/>
+    </linearGradient>
+    <linearGradient id="camera-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5E6B84"/><stop offset=".45" stop-color="#222B3D"/><stop offset="1" stop-color="#05070C"/>
+    </linearGradient>
+    <linearGradient id="camera-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#BFE3FF"/><stop offset=".45" stop-color="#5C7CFA"/><stop offset="1" stop-color="#6C4DFF"/>
+    </linearGradient>
+    <linearGradient id="camera-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3EFE6"/><stop offset=".4" stop-color="#9DA3B1"/><stop offset="1" stop-color="#3E4452"/>
+    </linearGradient>
+    <filter id="camera-shadow" x="-40%" y="-40%" width="180%" height="200%">
+      <feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#05060A" flood-opacity=".34"/>
+    </filter>
+    <filter id="camera-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<g filter="url(#camera-shadow)">
+  <rect x="38" y="86" width="180" height="118" rx="28" fill="url(#camera-body)" stroke="#FFFFFF" stroke-opacity=".17" stroke-width="1.5"/>
+  <path d="M84 92 L95 64 Q99 54 110 54 H146 Q157 54 161 64 L172 92" fill="url(#camera-body)" stroke="#FFFFFF" stroke-opacity=".15" stroke-width="1.5"/>
+  <rect x="60" y="66" width="28" height="16" rx="6" fill="#202632" stroke="#FFFFFF" stroke-opacity=".18"/>
+  <rect x="166" y="98" width="26" height="11" rx="5.5" fill="#10141C"/>
+  <circle cx="128" cy="145" r="58" fill="url(#camera-amber)"/>
+  <circle cx="128" cy="145" r="48" fill="url(#camera-glass)" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="2"/>
+  <circle cx="128" cy="145" r="33" fill="url(#camera-glass)" stroke="#FFB347" stroke-opacity=".6" stroke-width="1.5"/>
+  <path d="M101 128 A37 37 0 0 1 148 112" fill="none" stroke="#FFFFFF" stroke-opacity=".64" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="145" cy="161" r="8" fill="#FFFFFF" fill-opacity=".26"/>
+  <circle cx="193" cy="113" r="7" fill="#FF6A2B"/>
+  <rect x="50" y="98" width="21" height="10" rx="5" fill="#FFFFFF" fill-opacity=".12"/>
+  <path d="M52 128 C54 112 64 104 78 102" fill="none" stroke="#FFFFFF" stroke-opacity=".34" stroke-width="3" stroke-linecap="round"/>
+  <rect x="42" y="180" width="172" height="10" fill="#000000" fill-opacity=".18"/>
+</g>
+</svg>

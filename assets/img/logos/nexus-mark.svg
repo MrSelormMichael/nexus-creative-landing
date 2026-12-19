@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Nexus Creative Agency connected-nodes mark">
+  <title>Nexus Creative Agency mark</title>
+  
+  <g fill="none" stroke="#111111" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 48 V16 L48 48 V16"/>
+    <path d="M32 32 L16 16 M32 32 L48 48" stroke-width="1.15" opacity=".38"/>
+  </g>
+  <g fill="#111111">
+    <circle cx="16" cy="48" r="4.1"/><circle cx="16" cy="16" r="4.1"/>
+    <circle cx="48" cy="48" r="4.1"/><circle cx="48" cy="16" r="4.1"/>
+  </g>
+  <circle cx="32" cy="32" r="3.6" fill="#FF5A1F"/>
+  
+</svg>

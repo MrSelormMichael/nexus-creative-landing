@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="3D pen tool icon">
+
+  <defs>
+    <linearGradient id="pentool-amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD36A"/><stop offset=".48" stop-color="#FF9A3E"/><stop offset="1" stop-color="#FF4F1A"/>
+    </linearGradient>
+    <linearGradient id="pentool-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B4354"/><stop offset=".48" stop-color="#1B202A"/><stop offset="1" stop-color="#080A0F"/>
+    </linearGradient>
+    <linearGradient id="pentool-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5E6B84"/><stop offset=".45" stop-color="#222B3D"/><stop offset="1" stop-color="#05070C"/>
+    </linearGradient>
+    <linearGradient id="pentool-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#BFE3FF"/><stop offset=".45" stop-color="#5C7CFA"/><stop offset="1" stop-color="#6C4DFF"/>
+    </linearGradient>
+    <linearGradient id="pentool-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3EFE6"/><stop offset=".4" stop-color="#9DA3B1"/><stop offset="1" stop-color="#3E4452"/>
+    </linearGradient>
+    <filter id="pentool-shadow" x="-40%" y="-40%" width="180%" height="200%">
+      <feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#05060A" flood-opacity=".34"/>
+    </filter>
+    <filter id="pentool-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<g filter="url(#pentool-shadow)">
+  <g fill="none" stroke="url(#pentool-amber)" stroke-opacity=".55" stroke-width="2.5">
+    <path d="M32 190 C74 190 92 110 132 92 C170 76 202 106 226 74"/>
+    <path d="M32 190 L132 92" stroke-dasharray="2 8" stroke-opacity=".35"/>
+  </g>
+  <g fill="#FFF2D6" stroke="#FF9B3D" stroke-width="1.5">
+    <circle cx="32" cy="190" r="7"/><circle cx="132" cy="92" r="7"/><circle cx="226" cy="74" r="7"/>
+    <path d="M132 72 V52 H166" fill="none" stroke-opacity=".45"/>
+    <rect x="160" y="47" width="12" height="12" rx="3" fill="url(#pentool-amber)" stroke="none"/>
+  </g>
+  <g transform="rotate(32 128 128)">
+    <path d="M128 42 C151 70 168 99 168 128 C168 158 148 184 128 206 C108 184 88 158 88 128 C88 99 105 70 128 42 Z" fill="url(#pentool-amber)" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="2"/>
+    <path d="M128 50 C147 76 160 101 160 128 C160 152 144 174 128 192 C121 174 117 158 118 144 C119 127 123 116 128 50 Z" fill="#FFFFFF" fill-opacity=".18"/>
+    <path d="M128 150 V194" stroke="#491B06" stroke-opacity=".75" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="128" cy="142" r="7" fill="#6B2809" fill-opacity=".8" stroke="#FFD58A" stroke-opacity=".65" stroke-width="1.5"/>
+    <path d="M102 128 C104 110 112 92 121 79" fill="none" stroke="#FFE6B2" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="3D studio softbox icon">
+
+  <defs>
+    <linearGradient id="softbox-amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD36A"/><stop offset=".48" stop-color="#FF9A3E"/><stop offset="1" stop-color="#FF4F1A"/>
+    </linearGradient>
+    <linearGradient id="softbox-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B4354"/><stop offset=".48" stop-color="#1B202A"/><stop offset="1" stop-color="#080A0F"/>
+    </linearGradient>
+    <linearGradient id="softbox-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5E6B84"/><stop offset=".45" stop-color="#222B3D"/><stop offset="1" stop-color="#05070C"/>
+    </linearGradient>
+    <linearGradient id="softbox-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#BFE3FF"/><stop offset=".45" stop-color="#5C7CFA"/><stop offset="1" stop-color="#6C4DFF"/>
+    </linearGradient>
+    <linearGradient id="softbox-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3EFE6"/><stop offset=".4" stop-color="#9DA3B1"/><stop offset="1" stop-color="#3E4452"/>
+    </linearGradient>
+    <filter id="softbox-shadow" x="-40%" y="-40%" width="180%" height="200%">
+      <feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#05060A" flood-opacity=".34"/>
+    </filter>
+    <filter id="softbox-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<g filter="url(#softbox-shadow)">
+  <rect x="80" y="181" width="96" height="15" rx="7.5" fill="url(#softbox-body)" stroke="#FFFFFF" stroke-opacity=".15"/>
+  <path d="M128 170 V212" stroke="url(#softbox-metal)" stroke-width="8" stroke-linecap="round"/>
+  <g transform="rotate(-8 128 104)">
+    <rect x="42" y="34" width="172" height="140" rx="20" fill="url(#softbox-body)" stroke="#FFFFFF" stroke-opacity=".2" stroke-width="2"/>
+    <rect x="53" y="45" width="150" height="118" rx="13" fill="url(#softbox-amber)" opacity=".35"/>
+    <rect x="57" y="49" width="142" height="110" rx="11" fill="#FFF4D9" fill-opacity=".95"/>
+    <rect x="57" y="49" width="142" height="110" rx="11" fill="url(#softbox-amber)" opacity=".25"/>
+    <g stroke="#3A240A" stroke-opacity=".25" stroke-width="2">
+      <path d="M90 50 V159 M126 50 V159 M162 50 V159 M58 85 H198 M58 122 H198"/>
+    </g>
+    <ellipse cx="128" cy="104" rx="58" ry="42" fill="#FFFFFF" fill-opacity=".35" filter="url(#softbox-glow)"/>
+    <path d="M64 62 C84 48 151 45 191 52" fill="none" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+  </g>
+<g fill="none" stroke="url(#softbox-amber)" stroke-width="3" stroke-linecap="round" opacity=".55">
+    <path d="M40 48 Q28 102 40 156"/><path d="M27 38 Q11 102 27 166"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,65 @@
+[
+  {
+    "family": "Anton",
+    "style": "normal",
+    "weight": "400",
+    "file": "anton-normal-400.woff2",
+    "bytes": 18612
+  },
+  {
+    "family": "DM Sans",
+    "style": "italic",
+    "weight": "100 1000",
+    "file": "dm-sans-italic-1001000.woff2",
+    "bytes": 76248
+  },
+  {
+    "family": "DM Sans",
+    "style": "normal",
+    "weight": "100 1000",
+    "file": "dm-sans-normal-1001000.woff2",
+    "bytes": 62724
+  },
+  {
+    "family": "Instrument Serif",
+    "style": "italic",
+    "weight": "400",
+    "file": "instrument-serif-italic-400.woff2",
+    "bytes": 22128
+  },
+  {
+    "family": "Instrument Serif",
+    "style": "normal",
+    "weight": "400",
+    "file": "instrument-serif-normal-400.woff2",
+    "bytes": 21032
+  },
+  {
+    "family": "Manrope",
+    "style": "normal",
+    "weight": "200 800",
+    "file": "manrope-normal-200800.woff2",
+    "bytes": 24532
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "style": "italic",
+    "weight": "200 800",
+    "file": "plus-jakarta-sans-italic-200800.woff2",
+    "bytes": 29600
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "style": "normal",
+    "weight": "200 800",
+    "file": "plus-jakarta-sans-normal-200800.woff2",
+    "bytes": 27348
+  },
+  {
+    "family": "Syne",
+    "style": "normal",
+    "weight": "400 800",
+    "file": "syne-normal-400800.woff2",
+    "bytes": 34608
+  }
+]

@@ -1,0 +1,472 @@
+[
+  {
+    "name": "hero/accordion-photography",
+    "source": "px-12366700",
+    "size": [
+      1200,
+      1500
+    ],
+    "webp_kb": 42,
+    "jpg_kb": 107
+  },
+  {
+    "name": "hero/accordion-videography",
+    "source": "px-17112938",
+    "size": [
+      1200,
+      1500
+    ],
+    "webp_kb": 50,
+    "jpg_kb": 134
+  },
+  {
+    "name": "hero/accordion-design",
+    "source": "px-6322363",
+    "size": [
+      1200,
+      1500
+    ],
+    "webp_kb": 163,
+    "jpg_kb": 276
+  },
+  {
+    "name": "hero/accordion-branding",
+    "source": "px-30635723",
+    "size": [
+      1200,
+      1500
+    ],
+    "webp_kb": 57,
+    "jpg_kb": 149
+  },
+  {
+    "name": "hero/accordion-advertising",
+    "source": "px-36519146",
+    "size": [
+      1200,
+      1500
+    ],
+    "webp_kb": 58,
+    "jpg_kb": 133
+  },
+  {
+    "name": "hero/slide-showreel",
+    "source": "px-32803403",
+    "size": [
+      2160,
+      1440
+    ],
+    "webp_kb": 495,
+    "jpg_kb": 634
+  },
+  {
+    "name": "hero/slide-deedew",
+    "source": "u-PqG32DYCTM8",
+    "size": [
+      2160,
+      1440
+    ],
+    "webp_kb": 163,
+    "jpg_kb": 322
+  },
+  {
+    "name": "hero/slide-chef",
+    "source": "px-23483692",
+    "size": [
+      2160,
+      1440
+    ],
+    "webp_kb": 101,
+    "jpg_kb": 271
+  },
+  {
+    "name": "hero/slide-workshop",
+    "source": "px-6592729",
+    "size": [
+      2160,
+      1440
+    ],
+    "webp_kb": 64,
+    "jpg_kb": 166
+  },
+  {
+    "name": "hero/slide-nilee",
+    "source": "px-30677710",
+    "size": [
+      2160,
+      1440
+    ],
+    "webp_kb": 104,
+    "jpg_kb": 216
+  },
+  {
+    "name": "hero/cover-01",
+    "source": "u-PqG32DYCTM8",
+    "size": [
+      1000,
+      1250
+    ],
+    "webp_kb": 94,
+    "jpg_kb": 166
+  },
+  {
+    "name": "hero/cover-02",
+    "source": "px-23483692",
+    "size": [
+      1000,
+      1250
+    ],
+    "webp_kb": 91,
+    "jpg_kb": 168
+  },
+  {
+    "name": "hero/cover-03",
+    "source": "px-6592729",
+    "size": [
+      1000,
+      1250
+    ],
+    "webp_kb": 43,
+    "jpg_kb": 93
+  },
+  {
+    "name": "hero/cover-04",
+    "source": "px-30677710",
+    "size": [
+      1000,
+      1250
+    ],
+    "webp_kb": 55,
+    "jpg_kb": 104
+  },
+  {
+    "name": "hero/cover-05",
+    "source": "px-12366700",
+    "size": [
+      1000,
+      1250
+    ],
+    "webp_kb": 33,
+    "jpg_kb": 76
+  },
+  {
+    "name": "hero/cover-06",
+    "source": "px-17112938",
+    "size": [
+      1000,
+      1250
+    ],
+    "webp_kb": 39,
+    "jpg_kb": 98
+  },
+  {
+    "name": "hero/cover-07",
+    "source": "px-6322363",
+    "size": [
+      1000,
+      1250
+    ],
+    "webp_kb": 119,
+    "jpg_kb": 200
+  },
+  {
+    "name": "hero/reel-01",
+    "source": "u-PqG32DYCTM8",
+    "size": [
+      900,
+      1200
+    ],
+    "webp_kb": 86,
+    "jpg_kb": 150
+  },
+  {
+    "name": "hero/reel-02",
+    "source": "px-6592729",
+    "size": [
+      900,
+      1200
+    ],
+    "webp_kb": 37,
+    "jpg_kb": 82
+  },
+  {
+    "name": "hero/reel-03",
+    "source": "px-30688588",
+    "size": [
+      900,
+      1200
+    ],
+    "webp_kb": 73,
+    "jpg_kb": 120
+  },
+  {
+    "name": "hero/reel-04",
+    "source": "px-23483692",
+    "size": [
+      900,
+      1200
+    ],
+    "webp_kb": 86,
+    "jpg_kb": 151
+  },
+  {
+    "name": "hero/reel-05",
+    "source": "px-30635723",
+    "size": [
+      900,
+      1200
+    ],
+    "webp_kb": 40,
+    "jpg_kb": 93
+  },
+  {
+    "name": "hero/reel-06",
+    "source": "px-4011741",
+    "size": [
+      900,
+      1200
+    ],
+    "webp_kb": 102,
+    "jpg_kb": 178
+  },
+  {
+    "name": "hero/reel-07",
+    "source": "px-39549081",
+    "size": [
+      900,
+      1200
+    ],
+    "webp_kb": 138,
+    "jpg_kb": 191
+  },
+  {
+    "name": "hero/reel-08",
+    "source": "px-37084132",
+    "size": [
+      900,
+      1200
+    ],
+    "webp_kb": 41,
+    "jpg_kb": 108
+  },
+  {
+    "name": "hero/reel-09",
+    "source": "px-32477661",
+    "size": [
+      900,
+      1200
+    ],
+    "webp_kb": 99,
+    "jpg_kb": 163
+  },
+  {
+    "name": "hero/reel-10",
+    "source": "u-lCqrmNYXpPw",
+    "size": [
+      900,
+      1200
+    ],
+    "webp_kb": 128,
+    "jpg_kb": 199
+  },
+  {
+    "name": "work/deedew-foods",
+    "source": "u-PqG32DYCTM8",
+    "size": [
+      1600,
+      1200
+    ],
+    "webp_kb": 124,
+    "jpg_kb": 229
+  },
+  {
+    "name": "work/chef-abby",
+    "source": "px-23483692",
+    "size": [
+      1200,
+      1500
+    ],
+    "webp_kb": 113,
+    "jpg_kb": 225
+  },
+  {
+    "name": "work/clean-energy-workshop",
+    "source": "px-6592729",
+    "size": [
+      1600,
+      1200
+    ],
+    "webp_kb": 48,
+    "jpg_kb": 115
+  },
+  {
+    "name": "work/nilee-consult",
+    "source": "px-30677710",
+    "size": [
+      1600,
+      1200
+    ],
+    "webp_kb": 77,
+    "jpg_kb": 152
+  },
+  {
+    "name": "services/photography",
+    "source": "px-39549081",
+    "size": [
+      1400,
+      1750
+    ],
+    "webp_kb": 261,
+    "jpg_kb": 385
+  },
+  {
+    "name": "services/videography",
+    "source": "px-17112938",
+    "size": [
+      1400,
+      1750
+    ],
+    "webp_kb": 63,
+    "jpg_kb": 176
+  },
+  {
+    "name": "services/design-branding",
+    "source": "px-6322363",
+    "size": [
+      1400,
+      1750
+    ],
+    "webp_kb": 217,
+    "jpg_kb": 369
+  },
+  {
+    "name": "services/web-design",
+    "source": "px-7621352",
+    "size": [
+      1400,
+      1750
+    ],
+    "webp_kb": 269,
+    "jpg_kb": 416
+  },
+  {
+    "name": "services/advertising",
+    "source": "px-36519146",
+    "size": [
+      1400,
+      1750
+    ],
+    "webp_kb": 72,
+    "jpg_kb": 169
+  },
+  {
+    "name": "services/content-social",
+    "source": "px-30228213",
+    "size": [
+      1400,
+      1750
+    ],
+    "webp_kb": 76,
+    "jpg_kb": 212
+  },
+  {
+    "name": "services/studio-production",
+    "source": "px-4011741",
+    "size": [
+      1400,
+      1750
+    ],
+    "webp_kb": 171,
+    "jpg_kb": 319
+  },
+  {
+    "name": "why/why-nexus",
+    "source": "px-30688588",
+    "size": [
+      1600,
+      1200
+    ],
+    "webp_kb": 92,
+    "jpg_kb": 165
+  },
+  {
+    "name": "loader/loader-01",
+    "source": "u-PqG32DYCTM8",
+    "size": [
+      800,
+      1000
+    ],
+    "webp_kb": 70,
+    "jpg_kb": 118
+  },
+  {
+    "name": "loader/loader-02",
+    "source": "px-23483692",
+    "size": [
+      800,
+      1000
+    ],
+    "webp_kb": 67,
+    "jpg_kb": 116
+  },
+  {
+    "name": "loader/loader-03",
+    "source": "px-30677710",
+    "size": [
+      800,
+      1000
+    ],
+    "webp_kb": 38,
+    "jpg_kb": 71
+  },
+  {
+    "name": "loader/loader-04",
+    "source": "px-30635723",
+    "size": [
+      800,
+      1000
+    ],
+    "webp_kb": 32,
+    "jpg_kb": 71
+  },
+  {
+    "name": "loader/loader-05",
+    "source": "px-32803403",
+    "size": [
+      800,
+      1000
+    ],
+    "webp_kb": 137,
+    "jpg_kb": 172
+  },
+  {
+    "name": "loader/loader-06",
+    "source": "px-4011741",
+    "size": [
+      800,
+      1000
+    ],
+    "webp_kb": 81,
+    "jpg_kb": 138
+  },
+  {
+    "name": "loader/loader-07",
+    "source": "px-37084132",
+    "size": [
+      800,
+      1000
+    ],
+    "webp_kb": 29,
+    "jpg_kb": 76
+  },
+  {
+    "name": "loader/loader-08",
+    "source": "px-6592729",
+    "size": [
+      800,
+      1000
+    ],
+    "webp_kb": 29,
+    "jpg_kb": 64
+  }
+]

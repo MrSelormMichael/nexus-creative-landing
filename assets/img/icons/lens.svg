@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="3D camera lens icon">
+
+  <defs>
+    <linearGradient id="lens-amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD36A"/><stop offset=".48" stop-color="#FF9A3E"/><stop offset="1" stop-color="#FF4F1A"/>
+    </linearGradient>
+    <linearGradient id="lens-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B4354"/><stop offset=".48" stop-color="#1B202A"/><stop offset="1" stop-color="#080A0F"/>
+    </linearGradient>
+    <linearGradient id="lens-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5E6B84"/><stop offset=".45" stop-color="#222B3D"/><stop offset="1" stop-color="#05070C"/>
+    </linearGradient>
+    <linearGradient id="lens-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#BFE3FF"/><stop offset=".45" stop-color="#5C7CFA"/><stop offset="1" stop-color="#6C4DFF"/>
+    </linearGradient>
+    <linearGradient id="lens-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3EFE6"/><stop offset=".4" stop-color="#9DA3B1"/><stop offset="1" stop-color="#3E4452"/>
+    </linearGradient>
+    <filter id="lens-shadow" x="-40%" y="-40%" width="180%" height="200%">
+      <feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#05060A" flood-opacity=".34"/>
+    </filter>
+    <filter id="lens-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<g filter="url(#lens-shadow)" transform="rotate(-18 128 128)">
+  <circle cx="128" cy="128" r="94" fill="url(#lens-body)" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="128" cy="128" r="82" fill="none" stroke="url(#lens-amber)" stroke-width="7"/>
+  <circle cx="128" cy="128" r="73" fill="url(#lens-glass)" stroke="#FFFFFF" stroke-opacity=".16" stroke-width="2"/>
+  <circle cx="128" cy="128" r="55" fill="none" stroke="#FFFFFF" stroke-opacity=".16" stroke-width="2"/>
+  <circle cx="128" cy="128" r="42" fill="url(#lens-glass)" stroke="#FFB347" stroke-opacity=".45" stroke-width="1.2"/>
+  <path d="M88 112 A46 46 0 0 1 142 85" fill="none" stroke="#FFFFFF" stroke-opacity=".68" stroke-width="7" stroke-linecap="round"/>
+  <path d="M156 168 A46 46 0 0 1 118 178" fill="none" stroke="#FFC56B" stroke-opacity=".52" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="152" cy="152" r="10" fill="#FFFFFF" fill-opacity=".23"/>
+  <circle cx="80" cy="142" r="5" fill="#FF9B3D"/>
+  <circle cx="176" cy="106" r="4" fill="#FF9B3D"/>
+  <g fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="2">
+    <path d="M44 128 H62 M194 128 H212 M128 44 V62 M128 194 V212"/>
+  </g>
+</g>
+</svg>

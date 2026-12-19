@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="3D play button icon">
+
+  <defs>
+    <linearGradient id="play-amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD36A"/><stop offset=".48" stop-color="#FF9A3E"/><stop offset="1" stop-color="#FF4F1A"/>
+    </linearGradient>
+    <linearGradient id="play-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B4354"/><stop offset=".48" stop-color="#1B202A"/><stop offset="1" stop-color="#080A0F"/>
+    </linearGradient>
+    <linearGradient id="play-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5E6B84"/><stop offset=".45" stop-color="#222B3D"/><stop offset="1" stop-color="#05070C"/>
+    </linearGradient>
+    <linearGradient id="play-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#BFE3FF"/><stop offset=".45" stop-color="#5C7CFA"/><stop offset="1" stop-color="#6C4DFF"/>
+    </linearGradient>
+    <linearGradient id="play-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3EFE6"/><stop offset=".4" stop-color="#9DA3B1"/><stop offset="1" stop-color="#3E4452"/>
+    </linearGradient>
+    <filter id="play-shadow" x="-40%" y="-40%" width="180%" height="200%">
+      <feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#05060A" flood-opacity=".34"/>
+    </filter>
+    <filter id="play-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<g filter="url(#play-shadow)">
+  <rect x="62" y="58" width="136" height="150" rx="37" fill="#121722" stroke="#FFFFFF" stroke-opacity=".15" stroke-width="2" transform="rotate(8 130 132)"/>
+  <rect x="52" y="49" width="136" height="150" rx="37" fill="url(#play-amber)" stroke="#FFFFFF" stroke-opacity=".34" stroke-width="2"/>
+  <rect x="60" y="57" width="120" height="134" rx="30" fill="none" stroke="#FFFFFF" stroke-opacity=".23" stroke-width="2"/>
+  <path d="M74 72 C88 58 130 55 158 61 C174 64 183 74 185 86 C167 73 141 68 111 71 C93 73 82 80 74 72 Z" fill="#FFFFFF" fill-opacity=".26"/>
+  <path d="M104 91 C104 85 111 81 116 85 L171 116 C177 119 177 128 171 131 L116 162 C111 165 104 162 104 156 Z" fill="#FFF9ED" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/>
+  <path d="M108 97 L108 151" stroke="#D5C6A9" stroke-opacity=".4" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>

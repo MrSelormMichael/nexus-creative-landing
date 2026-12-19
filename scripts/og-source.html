@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nexus Creative Agency — social card</title>
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 48px 64px 44px;
+    background:
+      radial-gradient(520px 340px at 92% 8%, rgba(255, 133, 68, .24), transparent 70%),
+      radial-gradient(420px 280px at 82% 96%, rgba(255, 198, 155, .26), transparent 72%),
+      #F6F3EE;
+    color: #111111;
+    font-family: 'Manrope', sans-serif;
+  }
+  body::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .12;
+    background: url('../assets/img/grain.png') center / 280px repeat;
+  }
+  .og-top, .og-bottom { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+  .og-top img { display: block; width: 198px; height: auto; }
+  .og-place { font-size: 14px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #6B655D; }
+  .og-headline { position: relative; z-index: 1; margin: -44px 0 0; font-size: 132px; font-weight: 800; line-height: .88; letter-spacing: -.065em; }
+  .og-headline span { display: block; }
+  .og-headline em { color: #FF5A1F; font-family: 'Instrument Serif', serif; font-size: 1.12em; font-style: italic; font-weight: 400; line-height: .68; letter-spacing: -.035em; }
+  .og-bottom { align-items: flex-end; }
+  .og-disciplines { max-width: 700px; color: #615B53; font-size: 13px; font-weight: 700; letter-spacing: .08em; line-height: 1.6; text-transform: uppercase; }
+  .og-date { color: #111111; font-size: 14px; font-weight: 750; letter-spacing: .02em; }
+</style>
+</head>
+<body>
+  <div class="og-top">
+    <img src="../assets/img/logos/nexus-logo-dark.png" alt="Nexus Creative Agency">
+    <span class="og-place">Accra, Ghana</span>
+  </div>
+  <div class="og-headline">
+    <span>We create ideas</span>
+    <span>that move <em>brands.</em></span>
+  </div>
+  <div class="og-bottom">
+    <p class="og-disciplines">Photography · Videography · Graphic Design · Branding · Advertising</p>
+    <span class="og-date">nexuscreative.africa</span>
+  </div>
+</body>
+</html>
